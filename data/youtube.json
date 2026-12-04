@@ -6,13 +6,20 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "3Abi4BNJdlM",
-  "titulo": "FIAT PULSE BRANCO 2024/2025 1.3 FLEX DRIVE CVT",
-  "publicadoEm": "2026-12-03",
+  "id": "0hXF93dwZao",
+  "titulo": "MITSUBISHI ECLIPSE CROSS 2021/2022 1.5 MIVEC TURBO GASOLINA HPE CVT",
+  "publicadoEm": "2026-12-04",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/3Abi4BNJdlM"
+  "url": "https://www.youtube.com/shorts/0hXF93dwZao"
  },
  "videos": [
+  {
+   "id": "0hXF93dwZao",
+   "titulo": "MITSUBISHI ECLIPSE CROSS 2021/2022 1.5 MIVEC TURBO GASOLINA HPE CVT",
+   "publicadoEm": "2026-12-04",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/0hXF93dwZao"
+  },
   {
    "id": "3Abi4BNJdlM",
    "titulo": "FIAT PULSE BRANCO 2024/2025 1.3 FLEX DRIVE CVT",
@@ -47,13 +54,6 @@
    "publicadoEm": "2026-12-02",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/OluE7xnfhmk"
-  },
-  {
-   "id": "Jg_MuF2l0TA",
-   "titulo": "JEEP COMMANDER  2023/2023 2.0 TD380 TURBO DIESEL OVERLAND AT9",
-   "publicadoEm": "2026-12-02",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/Jg_MuF2l0TA"
   }
  ]
 }
