@@ -6,13 +6,34 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "0hXF93dwZao",
-  "titulo": "MITSUBISHI ECLIPSE CROSS 2021/2022 1.5 MIVEC TURBO GASOLINA HPE CVT",
+  "id": "dGHvtm47-gE",
+  "titulo": "NISSAN KICKS PRATA 2025/2026 1.0 TURBO FLEX ADVANCE DCT",
   "publicadoEm": "2026-12-04",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/0hXF93dwZao"
+  "url": "https://www.youtube.com/shorts/dGHvtm47-gE"
  },
  "videos": [
+  {
+   "id": "dGHvtm47-gE",
+   "titulo": "NISSAN KICKS PRATA 2025/2026 1.0 TURBO FLEX ADVANCE DCT",
+   "publicadoEm": "2026-12-04",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/dGHvtm47-gE"
+  },
+  {
+   "id": "GVUxggNPSWk",
+   "titulo": "JEEP COMPASS CINZA 2022/2022 1.3 T270 TURBO FLEX LONGITUDE AT6",
+   "publicadoEm": "2026-12-04",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/GVUxggNPSWk"
+  },
+  {
+   "id": "leWJgwoG41s",
+   "titulo": "FIAT STRADA PRETO  2021/2021 1.3 FIREFLY FLEX FREEDOM CS MANUAL",
+   "publicadoEm": "2026-12-04",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/leWJgwoG41s"
+  },
   {
    "id": "0hXF93dwZao",
    "titulo": "MITSUBISHI ECLIPSE CROSS 2021/2022 1.5 MIVEC TURBO GASOLINA HPE CVT",
@@ -33,27 +54,6 @@
    "publicadoEm": "2026-12-03",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/aXKfaV3MIxE"
-  },
-  {
-   "id": "W_nnv4XmPao",
-   "titulo": "JEEP COMMANDER PRETO 2021/2022 1.3 T270 TURBO FLEX OVERLAND AT6",
-   "publicadoEm": "2026-12-03",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/W_nnv4XmPao"
-  },
-  {
-   "id": "3eeFLJ24vcg",
-   "titulo": "CHERY ARRIZO 6 PRO  20212022 1.5 VVT TURBO iFLEX CVT",
-   "publicadoEm": "2026-12-03",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/3eeFLJ24vcg"
-  },
-  {
-   "id": "OluE7xnfhmk",
-   "titulo": "JEEP RENEGADE   2020/2020 1.8 16V FLEX 4P AUTOMÁTICO",
-   "publicadoEm": "2026-12-02",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/OluE7xnfhmk"
   }
  ]
 }
