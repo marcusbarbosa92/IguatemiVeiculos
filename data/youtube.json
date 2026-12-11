@@ -6,13 +6,41 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "4rX3RoPnw_c",
-  "titulo": "NISSAN FRONTIER 2021/2021 2.3 16V TURBO DIESEL XE CD 4X4 AUTOMÁTICO",
-  "publicadoEm": "2026-12-10",
+  "id": "uT3WaGegR8Y",
+  "titulo": "FIAT TORO 2023/2023 BRANCO  2.0 16V TURBO DIESEL VOLCANO 4WD AT9",
+  "publicadoEm": "2026-12-11",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/4rX3RoPnw_c"
+  "url": "https://www.youtube.com/shorts/uT3WaGegR8Y"
  },
  "videos": [
+  {
+   "id": "uT3WaGegR8Y",
+   "titulo": "FIAT TORO 2023/2023 BRANCO  2.0 16V TURBO DIESEL VOLCANO 4WD AT9",
+   "publicadoEm": "2026-12-11",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/uT3WaGegR8Y"
+  },
+  {
+   "id": "H7pHpb2sk1I",
+   "titulo": "FIAT FASTBACK 2022/2023 1.0 TURBO 200 FLEX IMPETUS CVT",
+   "publicadoEm": "2026-12-11",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/H7pHpb2sk1I"
+  },
+  {
+   "id": "I18M-LjZAKU",
+   "titulo": "BYD SEAL 2024/2025 82,5 KW ELÉTRICO AWD",
+   "publicadoEm": "2026-12-11",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/I18M-LjZAKU"
+  },
+  {
+   "id": "DOahgLia4u8",
+   "titulo": "JEEP COMPASS  CINZA 2022/2022 2.0 TD350 TURBO DIESEL LONGITUDE AT9",
+   "publicadoEm": "2026-12-11",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/DOahgLia4u8"
+  },
   {
    "id": "4rX3RoPnw_c",
    "titulo": "NISSAN FRONTIER 2021/2021 2.3 16V TURBO DIESEL XE CD 4X4 AUTOMÁTICO",
@@ -26,34 +54,6 @@
    "publicadoEm": "2026-12-10",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/9IfVllksKYQ"
-  },
-  {
-   "id": "m_wM1NF6JtQ",
-   "titulo": "JEEP RENEGADE 2025/2026 1.3 T270 TURBO FLEX LONGITUDE AT6",
-   "publicadoEm": "2026-12-10",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/m_wM1NF6JtQ"
-  },
-  {
-   "id": "_JYVIhhgacE",
-   "titulo": "LEAPMOTOR C10 2026/2027 28,4 KW REEV",
-   "publicadoEm": "2026-12-10",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/_JYVIhhgacE"
-  },
-  {
-   "id": "sZdsm2GIviA",
-   "titulo": "CHEVROLET TRACKER CINZA  2020/2021 1.0 TURBO FLEX LT AUTOMÁTICO",
-   "publicadoEm": "2026-12-10",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/sZdsm2GIviA"
-  },
-  {
-   "id": "13YLhCNH9_Q",
-   "titulo": "VOLVO XC40 BRANCO  2019/2020 2.0 T5 GASOLINA R-DESIGN AWD GEARTRONIC",
-   "publicadoEm": "2026-12-10",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/13YLhCNH9_Q"
   }
  ]
 }
