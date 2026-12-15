@@ -6,13 +6,27 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "uT3WaGegR8Y",
-  "titulo": "FIAT TORO 2023/2023 BRANCO  2.0 16V TURBO DIESEL VOLCANO 4WD AT9",
-  "publicadoEm": "2026-12-11",
+  "id": "UeocHRemPIQ",
+  "titulo": "MERCEDES-BENZ C  BRANCO 180 2013/2014 1.6 CGI SPORT 16V TURBO GASOLINA 4P AUTOMÁTICO",
+  "publicadoEm": "2026-12-14",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/uT3WaGegR8Y"
+  "url": "https://www.youtube.com/shorts/UeocHRemPIQ"
  },
  "videos": [
+  {
+   "id": "UeocHRemPIQ",
+   "titulo": "MERCEDES-BENZ C  BRANCO 180 2013/2014 1.6 CGI SPORT 16V TURBO GASOLINA 4P AUTOMÁTICO",
+   "publicadoEm": "2026-12-14",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/UeocHRemPIQ"
+  },
+  {
+   "id": "R4Cn4CIcIdI",
+   "titulo": "VOLKSWAGEN TAOS 2022/2023 1.4 250 TSI TOTAL FLEX COMFORTLINE AUTOMÁTICO",
+   "publicadoEm": "2026-12-14",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/R4Cn4CIcIdI"
+  },
   {
    "id": "uT3WaGegR8Y",
    "titulo": "FIAT TORO 2023/2023 BRANCO  2.0 16V TURBO DIESEL VOLCANO 4WD AT9",
@@ -40,20 +54,6 @@
    "publicadoEm": "2026-12-11",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/DOahgLia4u8"
-  },
-  {
-   "id": "4rX3RoPnw_c",
-   "titulo": "NISSAN FRONTIER 2021/2021 2.3 16V TURBO DIESEL XE CD 4X4 AUTOMÁTICO",
-   "publicadoEm": "2026-12-10",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/4rX3RoPnw_c"
-  },
-  {
-   "id": "9IfVllksKYQ",
-   "titulo": "VOLKSWAGEN NIVUS  VERMELHO 2023/2023 1.0 200 TSI TOTAL FLEX COMFORTLINE AUTOMÁTICO",
-   "publicadoEm": "2026-12-10",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/9IfVllksKYQ"
   }
  ]
 }
