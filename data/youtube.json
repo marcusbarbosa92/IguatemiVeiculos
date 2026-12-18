@@ -6,13 +6,27 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "n8hDHeOOXxI",
-  "titulo": "BYD SHARK  PRETO 2024/2025 1.5 TURBO PHEV GS AWD AUTOMÁTICO",
+  "id": "fqit2x96ymw",
+  "titulo": "NISSAN KICKS 2024/2024 1.6 16V FLEXSTART EXCLUSIVE XTRONIC",
   "publicadoEm": "2026-12-17",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/n8hDHeOOXxI"
+  "url": "https://www.youtube.com/shorts/fqit2x96ymw"
  },
  "videos": [
+  {
+   "id": "fqit2x96ymw",
+   "titulo": "NISSAN KICKS 2024/2024 1.6 16V FLEXSTART EXCLUSIVE XTRONIC",
+   "publicadoEm": "2026-12-17",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/fqit2x96ymw"
+  },
+  {
+   "id": "LLICzrCVE4M",
+   "titulo": "CHERY TIGGO 8  BRANC0 2022/2023 1.6 TGDI GASOLINA TXS DCT",
+   "publicadoEm": "2026-12-17",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/LLICzrCVE4M"
+  },
   {
    "id": "n8hDHeOOXxI",
    "titulo": "BYD SHARK  PRETO 2024/2025 1.5 TURBO PHEV GS AWD AUTOMÁTICO",
@@ -40,20 +54,6 @@
    "publicadoEm": "2026-12-17",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/JRO4xAesK3Q"
-  },
-  {
-   "id": "A1ZOvmTlNgE",
-   "titulo": "CHERY TIGGO 5x CINZA 2026/2027 1.5 VVT TURBO iFLEX SPORT CVT",
-   "publicadoEm": "2026-12-17",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/A1ZOvmTlNgE"
-  },
-  {
-   "id": "v-UucaCToBk",
-   "titulo": "JEEP COMPASS CINZA 2022/2022 1.3 T270 TURBO FLEX LONGITUDE AT6",
-   "publicadoEm": "2026-12-16",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/v-UucaCToBk"
   }
  ]
 }
