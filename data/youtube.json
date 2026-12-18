@@ -6,13 +6,27 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "fqit2x96ymw",
-  "titulo": "NISSAN KICKS 2024/2024 1.6 16V FLEXSTART EXCLUSIVE XTRONIC",
-  "publicadoEm": "2026-12-17",
+  "id": "PMsXdKvttfs",
+  "titulo": "PEUGEOT 208  PRATA 2022/2023 1.0 FIREFLY FLEX LIKE MANUAL",
+  "publicadoEm": "2026-12-18",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/fqit2x96ymw"
+  "url": "https://www.youtube.com/shorts/PMsXdKvttfs"
  },
  "videos": [
+  {
+   "id": "PMsXdKvttfs",
+   "titulo": "PEUGEOT 208  PRATA 2022/2023 1.0 FIREFLY FLEX LIKE MANUAL",
+   "publicadoEm": "2026-12-18",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/PMsXdKvttfs"
+  },
+  {
+   "id": "YrWARdsY31c",
+   "titulo": "NISSAN KICKS PRATA 2017/2018 1.6 16V FLEXSTART SV 4P XTRONIC",
+   "publicadoEm": "2026-12-18",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/YrWARdsY31c"
+  },
   {
    "id": "fqit2x96ymw",
    "titulo": "NISSAN KICKS 2024/2024 1.6 16V FLEXSTART EXCLUSIVE XTRONIC",
@@ -40,20 +54,6 @@
    "publicadoEm": "2026-12-17",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/DseoMgH-mdo"
-  },
-  {
-   "id": "eSg2rLzMzow",
-   "titulo": "JEEP COMMANDER CINZA  2022/2022 2.0 TD380 TURBO DIESEL OVERLAND AT9",
-   "publicadoEm": "2026-12-17",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/eSg2rLzMzow"
-  },
-  {
-   "id": "JRO4xAesK3Q",
-   "titulo": "FORD RANGER  BRANCO 2023/2024 3.0 V6 TURBO DIESEL CD XLT 4X4 AUTOMÁTICO",
-   "publicadoEm": "2026-12-17",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/JRO4xAesK3Q"
   }
  ]
 }
