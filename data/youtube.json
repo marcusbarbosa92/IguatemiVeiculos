@@ -6,13 +6,20 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "wOMFQcu5N5o",
-  "titulo": "VOLKSWAGEN NIVUS 2023/2024 1.0 200 TSI TOTAL FLEX COMFORTLINE AUTOMÁTICO",
-  "publicadoEm": "2026-12-23",
+  "id": "BG8jYZygYPQ",
+  "titulo": "FIAT PULSE 2022/20221.0 TURBO 200 FLEX DRIVE CVT",
+  "publicadoEm": "2026-12-28",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/wOMFQcu5N5o"
+  "url": "https://www.youtube.com/shorts/BG8jYZygYPQ"
  },
  "videos": [
+  {
+   "id": "BG8jYZygYPQ",
+   "titulo": "FIAT PULSE 2022/20221.0 TURBO 200 FLEX DRIVE CVT",
+   "publicadoEm": "2026-12-28",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/BG8jYZygYPQ"
+  },
   {
    "id": "wOMFQcu5N5o",
    "titulo": "VOLKSWAGEN NIVUS 2023/2024 1.0 200 TSI TOTAL FLEX COMFORTLINE AUTOMÁTICO",
@@ -47,13 +54,6 @@
    "publicadoEm": "2026-12-23",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/arGnn3qEqDw"
-  },
-  {
-   "id": "ogC1lP29dG4",
-   "titulo": "JEEP COMPASS CINZA  2020/2020 2.0 16V DIESEL LONGITUDE 4X4 AUTOMÁTICO",
-   "publicadoEm": "2026-12-23",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/ogC1lP29dG4"
   }
  ]
 }
