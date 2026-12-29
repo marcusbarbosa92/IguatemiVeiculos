@@ -6,13 +6,20 @@
   "url": "https://www.youtube.com/@IguatemiAutomoveis"
  },
  "ultimo": {
-  "id": "BG8jYZygYPQ",
-  "titulo": "FIAT PULSE 2022/20221.0 TURBO 200 FLEX DRIVE CVT",
-  "publicadoEm": "2026-12-28",
+  "id": "FMrGHC4nQJk",
+  "titulo": "FIAT PULSE PRETO",
+  "publicadoEm": "2026-12-29",
   "vertical": true,
-  "url": "https://www.youtube.com/shorts/BG8jYZygYPQ"
+  "url": "https://www.youtube.com/shorts/FMrGHC4nQJk"
  },
  "videos": [
+  {
+   "id": "FMrGHC4nQJk",
+   "titulo": "FIAT PULSE PRETO",
+   "publicadoEm": "2026-12-29",
+   "vertical": true,
+   "url": "https://www.youtube.com/shorts/FMrGHC4nQJk"
+  },
   {
    "id": "BG8jYZygYPQ",
    "titulo": "FIAT PULSE 2022/20221.0 TURBO 200 FLEX DRIVE CVT",
@@ -47,13 +54,6 @@
    "publicadoEm": "2026-12-23",
    "vertical": true,
    "url": "https://www.youtube.com/shorts/597VBamodVE"
-  },
-  {
-   "id": "arGnn3qEqDw",
-   "titulo": "FIAT PULSE PRETO  2025/2025 1.0 TURBO 200 HYBRID AUDACE CVT",
-   "publicadoEm": "2026-12-23",
-   "vertical": true,
-   "url": "https://www.youtube.com/shorts/arGnn3qEqDw"
   }
  ]
 }
